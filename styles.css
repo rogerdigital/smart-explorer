@@ -643,7 +643,7 @@ body.is-tablet .smart-explorer-clear-btn:active {
 	position: fixed;
 	padding: 4px 8px;
 	border-radius: 4px;
-	background: var(--background-modifier-message);
+	background: var(--background-secondary);
 	color: var(--text-normal);
 	font-size: var(--font-ui-smaller);
 	white-space: pre;
