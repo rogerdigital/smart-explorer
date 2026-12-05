@@ -1,6 +1,6 @@
 {
 	"name": "smart-explorer",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"description": "A tree-first Obsidian file explorer with sorting, grouping, filtering, and manual ordering.",
 	"main": "main.js",
 	"type": "module",
